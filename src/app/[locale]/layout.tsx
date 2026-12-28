@@ -222,9 +222,11 @@ export default async function LocaleLayout({
       <head>
         <meta name="format-detection" content="telephone=yes" />
 
-        {/* Google AdSense (optional placeholder) */}
-        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossOrigin="anonymous" />
-        <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXX" />
+        <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+        <template
+          id="adsense-verification-script"
+          dangerouslySetInnerHTML={{ __html: '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634" crossorigin="anonymous"></script>' }}
+        />
 
         {/* Google Analytics 4 */}
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.ga4Id}`} />

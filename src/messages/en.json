@@ -233,7 +233,7 @@
       },
       {
         "heading": "3. Third-Party Services",
-        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies."
+        "content": "Our website may use third-party services such as Google Maps (for embedded maps and location data), Google Analytics (for traffic analysis), and Unsplash (for images). These services have their own privacy policies. The weather section links to the Trinidad and Tobago Meteorological Service. Its privacy policy applies when you open the forecast."
       },
       {
         "heading": "4. Your Rights",
@@ -453,7 +453,8 @@
   },
   "weather": {
     "sectionTitle": "Weather at Queen's Park Savannah",
-    "sectionSubtitle": "Live conditions and a multi-day outlook so you can plan when to carry an umbrella, sunscreen or a rain jacket.",
+    "sectionSubtitle": "Check the Trinidad and Tobago Meteorological Service forecast before heading to the park.",
+    "officialForecast": "View the official weather forecast",
     "now": "Now",
     "today": "Today",
     "feelsLike": "Feels like",
